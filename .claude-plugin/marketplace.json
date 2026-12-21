@@ -1,0 +1,13 @@
+{
+  "name": "auto-handoff-fork",
+  "owner": {
+    "name": "mohdalhashemi98-hue"
+  },
+  "plugins": [
+    {
+      "name": "auto-handoff",
+      "source": "./",
+      "description": "Hands a Claude Code session off to a fresh one before the context fills."
+    }
+  ]
+}
