@@ -33,6 +33,21 @@ Loop guards stop a fresh session that starts large from handing off again right 
 
 Requires a Claude Code build with mods (function-hook plugins).
 
+Install from the marketplace (one step on Claude Code 2.1.275 or later):
+
+```
+/plugin install auto-handoff --marketplace mohdalhashemi98-hue/claude-auto-handoff
+```
+
+On older builds, add the marketplace first, then install:
+
+```sh
+claude plugin marketplace add mohdalhashemi98-hue/claude-auto-handoff
+claude plugin install auto-handoff@auto-handoff-fork
+```
+
+To work on the plugin itself, run it from a local clone instead:
+
 ```sh
 git clone https://github.com/alexknowshtml/claude-auto-handoff.git ~/claude-auto-handoff
 claude --plugin-dir ~/claude-auto-handoff
